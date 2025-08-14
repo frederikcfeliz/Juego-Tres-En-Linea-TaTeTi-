@@ -1,0 +1,8 @@
+C:\Users\Frederick Feliz\source\repos\Juego Tres En Linea\Juego Tres En Linea\bin\Debug\Juego Tres En Linea.exe.config
+C:\Users\Frederick Feliz\source\repos\Juego Tres En Linea\Juego Tres En Linea\bin\Debug\Juego Tres En Linea.exe
+C:\Users\Frederick Feliz\source\repos\Juego Tres En Linea\Juego Tres En Linea\bin\Debug\Juego Tres En Linea.pdb
+C:\Users\Frederick Feliz\source\repos\Juego Tres En Linea\Juego Tres En Linea\obj\Debug\Juego Tres En Linea.csproj.AssemblyReference.cache
+C:\Users\Frederick Feliz\source\repos\Juego Tres En Linea\Juego Tres En Linea\obj\Debug\Juego Tres En Linea.csproj.CoreCompileInputs.cache
+C:\Users\Frederick Feliz\source\repos\Juego Tres En Linea\Juego Tres En Linea\obj\Debug\Juego Tres En Linea.exe
+C:\Users\Frederick Feliz\source\repos\Juego Tres En Linea\Juego Tres En Linea\obj\Debug\Juego Tres En Linea.pdb
+C:\Users\Frederick Feliz\source\repos\Juego Tres En Linea\Juego Tres En Linea\obj\Debug\Juego Tres En Linea.exe.config
